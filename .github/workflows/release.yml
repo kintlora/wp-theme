@@ -1,0 +1,37 @@
+name: Build & Publish Theme Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Package installable WordPress theme ZIP
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          VERSION="${TAG#v}"
+          mkdir -p dist/kintlora
+          rsync -av \
+            --exclude='.git*' \
+            --exclude='.github' \
+            --exclude='.distignore' \
+            --exclude='dist' \
+            --exclude='README.md' \
+            ./ dist/kintlora/
+          (cd dist && zip -r "../kintlora-theme-${VERSION}.zip" kintlora)
+          echo "ZIP_FILE=kintlora-theme-${VERSION}.zip" >> "$GITHUB_ENV"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ env.ZIP_FILE }}
+          generate_release_notes: true
