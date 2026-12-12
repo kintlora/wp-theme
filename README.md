@@ -2,9 +2,9 @@
 
 A fast, zero-bloat classic WordPress & WooCommerce theme crafted in an editorial Nordic palette (warm ivory paper `#FFFDF8`, deep maritime `#15334E`, coastal slate `#EDF4F7`, terracotta `#D6421A`, emerald `#295A37`, with `Plus Jakarta Sans` and `JetBrains Mono`).
 
-Designed for independent D2C WooCommerce merchants and paired natively with **[Kintlora for WooCommerce](https://github.com/kintlora/kintlora-for-woocommerce)** (self-service returns portal, WISMO shipment tracking, instant 110% Store Credit, and EU Directive 2023/2673 withdrawal compliance).
+The theme styles the tracking, returns and EU withdrawal pages from **[Kintlora for WooCommerce](https://github.com/kintlora/kintlora-for-woocommerce)**. Merchants can offer store credit and choose a bonus for eligible returns.
 
-**Live Demo:** [https://wp.demo.kintlora.com](https://wp.demo.kintlora.com)
+The [demo store](https://wp.demo.kintlora.com/) also runs [Postlora for WooCommerce](https://github.com/kintlora/postlora-for-woocommerce) for verified order questions and in-chat returns. Both plugins are optional. The theme works on its own.
 
 ## Highlights
 
