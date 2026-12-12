@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'KINTLORA_THEME_VERSION', '1.0.0' );
+define( 'KINTLORA_THEME_VERSION', '2.0.0' );
 
 add_action( 'after_setup_theme', function () {
 	load_theme_textdomain( 'kintlora', get_template_directory() . '/languages' );

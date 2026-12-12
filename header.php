@@ -138,7 +138,7 @@ $fallback_nav = $has_menu ? array() : kintlora_theme_fallback_nav_items();
 		}
 		if ( ! empty( $header_cta['label'] ) && ! empty( $header_cta['url'] ) ) {
 			printf(
-				'<div class="kl-mobile-drawer__cta"><a class="kl-btn kl-btn--dark kl-btn--sm" href="%s"%s>%s &rarr;</a></div>',
+				'<div class="kl-mobile-drawer__cta"><a class="kl-btn kl-btn--accent kl-btn--sm" href="%s"%s>%s &rarr;</a></div>',
 				esc_url( $header_cta['url'] ),
 				'_blank' === ( $header_cta['target'] ?? '_self' ) ? ' target="_blank" rel="noopener noreferrer"' : '',
 				esc_html( $header_cta['label'] )

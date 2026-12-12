@@ -23,7 +23,7 @@ $shop_url = ( class_exists( 'WooCommerce' ) && function_exists( 'wc_get_page_per
 		<div style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;">
 			<a class="kl-btn kl-btn--accent" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php echo esc_html__( 'Back to Home', 'kintlora' ); ?></a>
 			<?php if ( $shop_url ) : ?>
-				<a class="kl-btn kl-btn--dark" href="<?php echo esc_url( $shop_url ); ?>"><?php echo esc_html__( 'Browse Shop', 'kintlora' ); ?></a>
+				<a class="kl-btn kl-btn--outline" href="<?php echo esc_url( $shop_url ); ?>"><?php echo esc_html__( 'Browse Shop', 'kintlora' ); ?></a>
 			<?php endif; ?>
 		</div>
 	</div>

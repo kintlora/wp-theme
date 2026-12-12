@@ -27,7 +27,7 @@ get_header();
 			<form class="kl-search-form" role="search" method="get" action="<?php echo esc_url( home_url( '/' ) ); ?>">
 				<label class="kl-sr-only" for="kl-search-input"><?php echo esc_html__( 'Search', 'kintlora' ); ?></label>
 				<input id="kl-search-input" type="search" name="s" value="<?php echo esc_attr( get_search_query() ); ?>" placeholder="<?php echo esc_attr__( 'Search products or articles…', 'kintlora' ); ?>">
-				<button class="kl-btn kl-btn--dark kl-btn--sm" type="submit"><?php echo esc_html__( 'Search', 'kintlora' ); ?></button>
+				<button class="kl-btn kl-btn--accent kl-btn--sm" type="submit"><?php echo esc_html__( 'Search', 'kintlora' ); ?></button>
 			</form>
 		</div>
 	</section>

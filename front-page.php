@@ -35,7 +35,7 @@ $returns_url = kintlora_theme_returns_url();
 ?>
 
 <main id="primary">
-	<section class="kl-dark-band kl-hero">
+	<section class="kl-hero">
 		<div class="kl-container">
 			<div style="max-width:48rem;">
 				<?php if ( '' !== $hero_kicker ) : ?>
@@ -47,12 +47,12 @@ $returns_url = kintlora_theme_returns_url();
 				<?php endif; ?>
 				<div class="kl-hero__actions">
 					<?php if ( $has_wc ) : ?>
-						<a class="kl-btn kl-btn--sun" href="<?php echo esc_url( $shop_url ); ?>">
+						<a class="kl-btn kl-btn--accent" href="<?php echo esc_url( $shop_url ); ?>">
 							<?php echo esc_html__( 'Browse Catalog', 'kintlora' ); ?> &rarr;
 						</a>
 					<?php endif; ?>
 					<?php if ( '' !== $returns_url ) : ?>
-						<a class="kl-btn kl-btn--dark-outline" href="<?php echo esc_url( $returns_url ); ?>">
+						<a class="kl-btn kl-btn--outline" href="<?php echo esc_url( $returns_url ); ?>">
 							<?php echo esc_html__( 'Track Order & Returns', 'kintlora' ); ?>
 						</a>
 					<?php endif; ?>
