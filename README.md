@@ -2,9 +2,9 @@
 
 A fast, zero-bloat classic WordPress & WooCommerce theme built on Kintlora's *The Journey* design system (bright `#FFFFFF` canvas, soft `#F5F8FF` surfaces, Sky Blue `#096FEE`, Sunny Yellow `#FFD23F`, crisp `#111827` ink, pill controls, buoyant colored ambient shadows, and `Plus Jakarta Sans` + `JetBrains Mono`).
 
-The theme styles the tracking, returns and EU withdrawal pages from **[Kintlora for WooCommerce](https://github.com/kintlora/kintlora-for-woocommerce)**. Merchants can offer store credit and choose a bonus for eligible returns.
+The theme styles the tracking, returns and EU withdrawal pages from **[Kintlora for WooCommerce](https://wordpress.org/plugins/kintlora-for-woocommerce/)**. Merchants can offer store credit and choose a bonus for eligible returns.
 
-The [demo store](https://wp.demo.kintlora.com/) also runs [Postlora for WooCommerce](https://github.com/kintlora/postlora-for-woocommerce) for verified order questions and in-chat returns. Both plugins are optional. The theme works on its own.
+The [demo store](https://wp-demo.kintlora.com/) also runs [Postlora for WooCommerce](https://wordpress.org/plugins/postlora-for-woocommerce/) for verified order questions and in-chat returns. Both plugins are optional. The theme works on its own.
 
 ## Highlights
 
